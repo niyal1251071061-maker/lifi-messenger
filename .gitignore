@@ -1,0 +1,11 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+*.rar
+*.zip
+~$*
+__pycache__/
+.DS_Store
+Thumbs.db
